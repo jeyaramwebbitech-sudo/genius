@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genius Bharat Power Engineer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            red: '#E51921',
+                            redHover: '#cc161d',
+                            dark: '#0B0D12',
+                            gray: '#8C92A0'
+                        }
+                    },
+                    backgroundImage: {
+                        'hero-pattern': "linear-gradient(to right, rgba(11, 13, 18, 1) 0%, rgba(11, 13, 18, 0.8) 30%, transparent 60%), url('banner.png')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Smooth Animations */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .animate-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-100 {
+            transition-delay: 100ms;
+        }
+
+        .delay-200 {
+            transition-delay: 200ms;
+        }
+
+        .delay-300 {
+            transition-delay: 300ms;
+        }
+
+        .delay-400 {
+            transition-delay: 400ms;
+        }
+    </style>
+</head>
+
+<body class="bg-brand-dark text-white font-sans antialiased min-h-screen flex flex-col relative overflow-x-hidden">
+
+    <!-- Navigation Section -->
+    <header class="w-full bg-white shadow-sm py-4 px-6 md:px-8 lg:px-16 flex items-center justify-between z-50 relative animate-on-scroll is-visible">
+        <!-- Logo -->
+        <div class="flex items-center gap-3">
+            <img src="logo.png" alt="Logo" class="w-40 object-contain">
+        </div>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden lg:flex items-center gap-8 font-medium text-sm">
+            <a href="#" class="relative text-brand-red font-semibold after:content-[''] after:absolute after:-bottom-2 after:left-0 after:w-full after:h-[2px] after:bg-brand-red">Home</a>
+            <a href="#" class="text-gray-600 hover:text-brand-red transition-colors flex items-center gap-1">Solutions <i class="ph ph-caret-down text-xs"></i></a>
+            <a href="#" class="text-gray-600 hover:text-brand-red transition-colors flex items-center gap-1">Products <i class="ph ph-caret-down text-xs"></i></a>
+            <a href="#" class="text-gray-600 hover:text-brand-red transition-colors flex items-center gap-1">Industries <i class="ph ph-caret-down text-xs"></i></a>
+            <a href="#" class="text-gray-600 hover:text-brand-red transition-colors">Projects</a>
+            <a href="#" class="text-gray-600 hover:text-brand-red transition-colors">About Us</a>
+            <a href="#" class="text-gray-600 hover:text-brand-red transition-colors">Contact</a>
+        </nav>
+
+        <!-- Right Side: CTA & Mobile Toggle Button -->
+        <div class="flex items-center gap-4">
+            <!-- CTA -->
+            <a href="#" class="hidden md:flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redHover transition-colors text-white text-sm font-semibold py-2.5 px-6 rounded-md">
+                GET A QUOTE <i class="ph ph-arrow-right"></i>
+            </a>
+
+            <!-- Mobile Menu Hamburger Button -->
+            <button id="mobile-menu-btn" class="lg:hidden text-gray-900 text-2xl focus:outline-none p-1">
+                <i class="ph ph-list" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu (Dropdown) -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white shadow-xl border-t border-gray-100 flex-col py-2 px-6 md:px-8 pb-6 gap-2 z-40 lg:hidden">
+            <a href="#" class="text-brand-red font-semibold block py-3 border-b border-gray-50">Home</a>
+            <a href="#" class="text-gray-700 hover:text-brand-red font-medium flex items-center justify-between py-3 border-b border-gray-50">Solutions <i class="ph ph-caret-down text-xs"></i></a>
+            <a href="#" class="text-gray-700 hover:text-brand-red font-medium flex items-center justify-between py-3 border-b border-gray-50">Products <i class="ph ph-caret-down text-xs"></i></a>
+            <a href="#" class="text-gray-700 hover:text-brand-red font-medium flex items-center justify-between py-3 border-b border-gray-50">Industries <i class="ph ph-caret-down text-xs"></i></a>
+            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-3 border-b border-gray-50">Projects</a>
+            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-3 border-b border-gray-50">About Us</a>
+            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-3 border-b border-gray-50">Contact</a>
+
+            <!-- Mobile CTA (shows on small screens only) -->
+            <a href="#" class="md:hidden w-full flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redHover text-white text-sm font-semibold py-3 px-6 rounded-md mt-4">
+                GET A QUOTE <i class="ph ph-arrow-right"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-grow flex flex-col w-full">
+
+        <!-- Hero Section (Background applied directly here) -->
+        <section id="hero" class="relative w-full bg-hero-pattern bg-cover bg-center bg-no-repeat px-6 md:px-8 lg:px-16 py-16 md:py-24 min-h-[80vh] flex flex-col justify-center overflow-hidden">
+            
+            <!-- Ambient Red Glow moved inside the hero section -->
+            <div class="absolute top-1/4 right-0 w-[800px] h-[800px] bg-brand-red/20 rounded-full blur-[120px] pointer-events-none translate-x-1/3"></div>
+
+            <div class="max-w-3xl relative z-10">
+                <!-- Subheading -->
+                <div class="flex flex-wrap items-center gap-2 mb-6 animate-on-scroll">
+                    <span class="text-brand-red font-bold text-sm tracking-widest uppercase">SMART ENERGY.</span>
+                    <span class="text-white font-bold text-sm tracking-widest uppercase">STRONGER FUTURE.</span>
+                </div>
+
+                <!-- Headline -->
+                <h1 class="font-display font-black text-5xl md:text-6xl leading-[1.05] mb-6 animate-on-scroll delay-100">
+                    <span class="block">POWERING</span>
+                    <span class="block">TOMORROW</span>
+                    <span class="block">SUSTAINABLY</span>
+                </h1>
+
+                <!-- Description -->
+                <p class="text-gray-200 text-base max-w-xl leading-relaxed mb-10 animate-on-scroll delay-200">
+                    Complete Solar Power, Battery Energy Storage, Industrial Backup Systems & Water Treatment Solutions for a Better Tomorrow.
+                </p> 
+                <!-- Action Buttons -->
+                <div class="flex flex-col sm:flex-row flex-wrap items-center gap-4 animate-on-scroll delay-400">
+                    <a href="#" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redHover transition-colors text-white text-sm font-semibold py-3.5 px-8 rounded-md">
+                        EXPLORE SOLUTIONS <i class="ph ph-arrow-right"></i>
+                    </a>
+                    <a href="#" class="w-full sm:w-auto flex items-center justify-center gap-2 bg-transparent border border-gray-500 hover:border-white transition-colors text-white text-sm font-semibold py-3.5 px-8 rounded-md">
+                        REQUEST CONSULTATION <i class="ph ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section> 
+ 
+
+
+        <!-- CLEAN HERO SECTION WITH ANIMATED OBJECTS & ROTATIONS -->
+<section id="hero" class="relative bg-[#FAFAFA] pt-24 pb-32 lg:pt-32 lg:pb-40 overflow-hidden flex items-center min-h-[90vh]">
+
+    <!-- ================= BACKGROUND LAYERS ================= -->
+    
+    <!-- 1. Faded Landscape Background (Solar/Windmills) -->
+    <div class="absolute inset-0 z-0 pointer-events-none opacity-20 mix-blend-multiply grayscale">
+        <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?q=80&w=2000&auto=format&fit=crop" 
+             alt="Energy Background" 
+             class="w-full h-full object-cover">
+        <!-- Fade masks to blend into the white background -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#FAFAFA] via-[#FAFAFA]/70 to-transparent"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-[#FAFAFA] via-transparent to-transparent"></div>
+    </div>
+
+    <!-- 2. Dot Matrix Pattern (Top Left) -->
+    <div class="absolute top-0 left-0 w-1/3 h-64 bg-[radial-gradient(#000000_1px,transparent_1px)] [background-size:20px_20px] opacity-[0.03] z-0 pointer-events-none" style="mask-image: linear-gradient(to bottom right, black, transparent);"></div>
+
+    <!-- 3. Center Blurred Red Lightning/Glow Graphic -->
+    <div class="absolute top-1/2 left-1/2 -translate-x-[60%] -translate-y-1/2 w-[300px] md:w-[500px] h-[600px] z-0 pointer-events-none opacity-60 mix-blend-multiply">
+        <svg viewBox="0 0 200 400" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-[0_0_50px_rgba(229,25,33,0.8)]">
+            <path d="M120 0L20 180H90L50 400L180 150H110L120 0Z" fill="url(#lightning_grad)"/>
+            <defs>
+                <linearGradient id="lightning_grad" x1="100" y1="0" x2="100" y2="400" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#E51921"/>
+                    <stop offset="1" stop-color="#E51921" stop-opacity="0.1"/>
+                </linearGradient>
+            </defs>
+        </svg>
+    </div>
+
+    <!-- 4. Bottom Flowing Red Waves -->
+    <div class="absolute bottom-0 left-0 w-full z-0 pointer-events-none overflow-hidden h-[150px] md:h-[250px]">
+        <svg viewBox="0 0 1440 320" preserveAspectRatio="none" class="absolute bottom-0 w-[150%] h-full transform -translate-x-10">
+            <path fill="none" stroke="#E51921" stroke-width="1" stroke-opacity="0.3" d="M0,224L80,213.3C160,203,320,181,480,186.7C640,192,800,224,960,224C1120,224,1280,192,1360,176L1440,160"></path>
+            <path fill="none" stroke="#E51921" stroke-width="2" stroke-opacity="0.5" d="M0,288L80,266.7C160,245,320,203,480,197.3C640,192,800,224,960,245.3C1120,267,1280,277,1360,282.7L1440,288"></path>
+            <path fill="none" stroke="#E51921" stroke-width="0.5" stroke-opacity="0.8" d="M0,320L80,298.7C160,277,320,235,480,213.3C640,192,800,192,960,208C1120,224,1280,256,1360,272L1440,288"></path>
+        </svg>
+    </div>
+
+
+    <!-- ================= MAIN CONTENT GRID ================= -->
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+        <!-- LEFT CONTENT -->
+        <div class="lg:col-span-6 animate-on-scroll">
+            
+            <!-- Subheading -->
+            <span class="text-gray-900 font-bold text-xs md:text-sm tracking-widest uppercase mb-4 block">
+                UNINTERRUPTED POWER.
+            </span>
+
+            <!-- Main Heading -->
+            <h1 class="font-display font-black text-5xl lg:text-[4rem] leading-[1.05] mb-6 text-brand-dark tracking-tight">
+                EVERY MOMENT.<br>
+                <span class="text-brand-red">EVERY TIME.</span>
+            </h1>
+
+            <!-- Paragraph -->
+            <p class="text-gray-700 text-[17px] max-w-[480px] mb-8 leading-relaxed font-medium">
+                Advanced Battery Energy Storage, UPS & Inverter Systems for Homes, Businesses & Industries.
+            </p>
+
+            <!-- Features Grid (Restyled to match the reference image exactly) -->
+            <div class="flex flex-wrap items-center gap-x-6 gap-y-5 mb-10 w-full max-w-lg">
+                <!-- Feature 1 -->
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-md border border-brand-red flex items-center justify-center text-brand-red flex-shrink-0 bg-red-50/50">
+                        <i class="ph ph-shield-check text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gray-900 leading-tight">Smart<br>Monitoring</span>
+                </div>
+                <!-- Feature 2 -->
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-md border border-brand-red flex items-center justify-center text-brand-red flex-shrink-0 bg-red-50/50">
+                        <i class="ph ph-asterisk text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gray-900 leading-tight">High<br>Efficiency</span>
+                </div>
+                <!-- Feature 3 -->
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-md border border-brand-red flex items-center justify-center text-brand-red flex-shrink-0 bg-red-50/50">
+                        <i class="ph ph-plus-circle text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gray-900 leading-tight">Total<br>Protection</span>
+                </div>
+                <!-- Feature 4 -->
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-md border border-brand-red flex items-center justify-center text-brand-red flex-shrink-0 bg-red-50/50">
+                        <i class="ph ph-prohibit text-lg"></i>
+                    </div>
+                    <span class="text-[11px] font-bold text-gray-900 leading-tight">Zero<br>Downtime</span>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap items-center gap-4">
+                <a href="#" class="bg-brand-red text-white text-xs font-bold tracking-wide uppercase py-3.5 px-8 rounded-md flex items-center gap-2 hover:bg-[#c2141a] transition-colors shadow-[0_4px_15px_rgba(229,25,33,0.3)]">
+                    EXPLORE SOLUTIONS <i class="ph ph-arrow-right text-base"></i>
+                </a>
+                <a href="#" class="bg-white text-gray-900 text-xs font-bold tracking-wide uppercase py-3.5 px-8 rounded-md flex items-center gap-2 hover:bg-gray-50 transition-colors border border-gray-200 shadow-sm">
+                    TALK TO EXPERT <i class="ph ph-arrow-right text-base"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- RIGHT CONTENT: 3D PODIUM, ANIMATED RINGS & BATTERY OBJECTS -->
+        <div class="lg:col-span-6 relative flex justify-center items-end h-[500px] lg:h-[600px] animate-on-scroll delay-200 mt-12 lg:mt-0">
+            
+            <!-- 1. Rotating Background Tech Rings (ANIMATIONS) -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[450px] h-[450px] lg:w-[600px] lg:h-[600px] pointer-events-none z-0 flex items-center justify-center opacity-40 mix-blend-multiply">
+                
+                <!-- Outer Ring (Spins Clockwise) -->
+                <svg viewBox="0 0 500 500" class="absolute inset-0 w-full h-full animate-[spin_40s_linear_infinite]">
+                    <circle cx="250" cy="250" r="240" fill="none" stroke="#E51921" stroke-width="1" stroke-dasharray="10 15" opacity="0.6"/>
+                    <circle cx="250" cy="10" r="4" fill="#E51921"/>
+                    <circle cx="250" cy="490" r="4" fill="#E51921"/>
+                    <circle cx="10" cy="250" r="4" fill="#E51921"/>
+                    <circle cx="490" cy="250" r="4" fill="#E51921"/>
+                </svg>
+
+                <!-- Middle Ring (Spins Counter-Clockwise) -->
+                <svg viewBox="0 0 500 500" class="absolute inset-4 w-[calc(100%-2rem)] h-[calc(100%-2rem)] animate-[spin_30s_linear_infinite_reverse]">
+                    <circle cx="250" cy="250" r="200" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="50 20" opacity="0.3"/>
+                    <circle cx="50" cy="250" r="3" fill="#333"/>
+                </svg>
+
+                <!-- Inner Thin Ring (Spins Fast Clockwise) -->
+                <svg viewBox="0 0 500 500" class="absolute inset-12 w-[calc(100%-6rem)] h-[calc(100%-6rem)] animate-[spin_20s_linear_infinite]">
+                    <circle cx="250" cy="250" r="160" fill="none" stroke="#E51921" stroke-width="0.5" opacity="0.8"/>
+                    <!-- Tracking dot -->
+                    <circle cx="250" cy="90" r="3" fill="#E51921" class="shadow-[0_0_10px_#E51921]"/>
+                </svg>
+            </div>
+
+            <!-- 2. The 3D White Podium Base -->
+            <div class="relative w-full max-w-[550px] z-10 flex justify-center">
+                
+                <!-- Podium Bottom Shadow/Base -->
+                <div class="absolute -bottom-8 left-1/2 -translate-x-1/2 w-[110%] h-[120px] bg-white rounded-[100%] shadow-[0_30px_50px_rgba(0,0,0,0.15)] border-b-4 border-gray-100"></div>
+                
+                <!-- Podium Top Surface -->
+                <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 w-[100%] h-[100px] bg-gradient-to-b from-[#ffffff] to-[#f4f4f4] rounded-[100%] shadow-[inset_0_-5px_15px_rgba(0,0,0,0.03)] border border-white"></div>
+                
+                <!-- 3. The Main Objects (Batteries/Inverters Image) -->
+                <!-- Place your transparent PNG product image here -->
+                <img src="https://images.unsplash.com/photo-1544377193-33dcf4d68fb5?q=80&w=800&auto=format&fit=crop" 
+                     alt="Genius Battery Storage Systems" 
+                     class="relative z-20 w-[95%] h-auto object-contain drop-shadow-[0_20px_30px_rgba(0,0,0,0.2)] mix-blend-multiply pb-10"
+                     style="clip-path: inset(0 0 5% 0);">
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+    </main>
+
+    <!-- JavaScript for Mobile Menu Toggle -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIcon = document.getElementById('menu-icon');
+
+            mobileMenuBtn.addEventListener('click', () => {
+                // Toggle the menu visibility
+                mobileMenu.classList.toggle('hidden');
+                mobileMenu.classList.toggle('flex');
+
+                // Toggle the icon between List (hamburger) and X (close)
+                if (menuIcon.classList.contains('ph-list')) {
+                    menuIcon.classList.remove('ph-list');
+                    menuIcon.classList.add('ph-x');
+                } else {
+                    menuIcon.classList.remove('ph-x');
+                    menuIcon.classList.add('ph-list');
+                }
+            });
+        });
+    </script>
+
+    <!-- Vanilla JS Intersection Observer for smooth animations -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        // Optional: Unobserve after animating once
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, observerOptions);
+
+            const animatedElements = document.querySelectorAll('.animate-on-scroll');
+            animatedElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+
+</html>

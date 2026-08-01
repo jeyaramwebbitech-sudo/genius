@@ -1,0 +1,106 @@
+ /* Custom Smooth Animations */
+ .animate-on-scroll {
+     opacity: 0;
+     transform: translateY(30px);
+     transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+ }
+
+ .animate-on-scroll.is-visible {
+     opacity: 1;
+     transform: translateY(0);
+ }
+
+ .delay-100 {
+     transition-delay: 100ms;
+ }
+
+ .delay-200 {
+     transition-delay: 200ms;
+ }
+
+ .delay-300 {
+     transition-delay: 300ms;
+ }
+
+ .delay-400 {
+     transition-delay: 400ms;
+ }
+
+
+ /* Custom Styles for Testimonials Section */
+ .testimonial-swiper {
+     padding-top: 10px !important;
+     padding-bottom: 60px !important;
+     /* Space for pagination */
+ }
+
+ /* Ensure all slides stretch to the same height */
+ .testimonial-swiper .swiper-slide {
+     height: auto;
+ }
+
+ /* Base styles for all cards (Simple, uniform state) */
+ .testimonial-card {
+     height: 100%;
+     display: flex;
+     flex-direction: column;
+     transition: all 0.3s ease;
+     border-bottom: 4px solid transparent;
+ }
+
+ /* Optional: Simple hover effect for all cards */
+ .testimonial-card:hover {
+     border-bottom-color: #E51921;
+     box-shadow: 0 15px 35px -5px rgba(0, 0, 0, 0.08);
+     transform: translateY(-5px);
+ }
+
+ /* Custom Navigation Arrows */
+ .testi-nav-btn {
+     width: 50px;
+     height: 50px;
+     background: white;
+     border-radius: 50%;
+     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     color: #E51921;
+     position: absolute;
+     top: 50%;
+     transform: translateY(-50%);
+     z-index: 20;
+     cursor: pointer;
+     transition: all 0.3s ease;
+     border: 1px solid #f3f4f6;
+ }
+
+ .testi-nav-btn:hover {
+     background: #E51921;
+     color: white;
+     transform: translateY(-50%) scale(1.05);
+ }
+
+ .testi-prev {
+     left: 0;
+ }
+
+ .testi-next {
+     right: 0;
+ }
+
+ /* Custom Pagination */
+ .testimonial-swiper .swiper-pagination-bullet {
+     background-color: #D1D5DB;
+     opacity: 1;
+     width: 8px;
+     height: 8px;
+     margin: 0 6px !important;
+     transition: all 0.3s ease;
+ }
+
+ .testimonial-swiper .swiper-pagination-bullet-active {
+     background-color: #E51921;
+     width: 8px;
+     border-radius: 4px;
+ }
