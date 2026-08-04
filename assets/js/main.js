@@ -168,71 +168,71 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-//   Vanilla JS for Accordion Functionality   
-document.addEventListener('DOMContentLoaded', () => {
-    const accordionHeaders = document.querySelectorAll('.faq-header');
+  // Vanilla JS for Accordion Functionality
+    document.addEventListener('DOMContentLoaded', () => {
+        const accordionHeaders = document.querySelectorAll('.faq-header');
 
-    accordionHeaders.forEach(header => {
-        header.addEventListener('click', () => {
-            const currentItem = header.closest('.faq-item');
-            const currentContent = currentItem.querySelector('.faq-content');
-            const currentIcon = currentItem.querySelector('.faq-icon i');
-            const currentIconBg = currentItem.querySelector('.faq-icon');
-            const currentNum = currentItem.querySelector('.faq-num');
-            const isOpen = currentItem.classList.contains('is-open');
+        accordionHeaders.forEach(header => {
+            header.addEventListener('click', () => {
+                const currentItem = header.closest('.faq-item');
+                const currentContent = currentItem.querySelector('.faq-content');
+                const currentIcon = currentItem.querySelector('.faq-icon i');
+                const currentIconBg = currentItem.querySelector('.faq-icon');
+                const currentNum = currentItem.querySelector('.faq-num');
+                const isOpen = currentItem.classList.contains('is-open');
 
-            // Close all accordion items
-            document.querySelectorAll('.faq-item').forEach(item => {
-                // Remove active styles
-                item.classList.remove('is-open', 'border-brand-red', 'shadow-[0_4px_20px_rgba(0,0,0,0.06)]');
-                item.classList.add('border-transparent', 'shadow-[0_4px_15px_rgba(0,0,0,0.03)]');
+                // Close all accordion items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    // Remove active styles
+                    item.classList.remove('is-open', 'border-brand-red', 'shadow-[0_4px_20px_rgba(0,0,0,0.06)]');
+                    item.classList.add('border-transparent', 'shadow-[0_4px_15px_rgba(0,0,0,0.03)]');
 
-                // Collapse content
-                item.querySelector('.faq-content').style.maxHeight = null;
+                    // Collapse content
+                    item.querySelector('.faq-content').style.maxHeight = null;
 
-                // Reset Icons (+ sign and gray bg)
-                const icon = item.querySelector('.faq-icon i');
-                icon.classList.remove('ph-minus');
-                icon.classList.add('ph-plus');
+                    // Reset Icons (+ sign and gray bg)
+                    const icon = item.querySelector('.faq-icon i');
+                    icon.classList.remove('ph-minus');
+                    icon.classList.add('ph-plus');
 
-                const iconBg = item.querySelector('.faq-icon');
-                iconBg.classList.remove('bg-brand-red', 'text-white', 'shadow-sm');
-                iconBg.classList.add('bg-gray-100', 'text-gray-600');
+                    const iconBg = item.querySelector('.faq-icon');
+                    iconBg.classList.remove('bg-brand-red', 'text-white', 'shadow-sm');
+                    iconBg.classList.add('bg-gray-100', 'text-gray-600');
 
-                // Reset Numbers (Black bg)
-                const num = item.querySelector('.faq-num');
-                num.classList.remove('bg-brand-red', 'shadow-sm');
-                num.classList.add('bg-[#1A1A1A]');
+                    // Reset Numbers (Black bg)
+                    const num = item.querySelector('.faq-num');
+                    num.classList.remove('bg-brand-red', 'shadow-sm');
+                    num.classList.add('bg-[#1A1A1A]');
+                });
+
+                // If the clicked item wasn't open, open it
+                if (!isOpen) {
+                    currentItem.classList.add('is-open', 'border-brand-red', 'shadow-[0_4px_20px_rgba(0,0,0,0.06)]');
+                    currentItem.classList.remove('border-transparent', 'shadow-[0_4px_15px_rgba(0,0,0,0.03)]');
+
+                    // Expand content dynamically based on scrollHeight
+                    currentContent.style.maxHeight = currentContent.scrollHeight + "px";
+
+                    // Set active icons (- sign and red bg)
+                    currentIcon.classList.remove('ph-plus');
+                    currentIcon.classList.add('ph-minus');
+
+                    currentIconBg.classList.remove('bg-gray-100', 'text-gray-600');
+                    currentIconBg.classList.add('bg-brand-red', 'text-white', 'shadow-sm');
+
+                    // Set active number (Red bg)
+                    currentNum.classList.remove('bg-[#1A1A1A]');
+                    currentNum.classList.add('bg-brand-red', 'shadow-sm');
+                }
             });
-
-            // If the clicked item wasn't open, open it
-            if (!isOpen) {
-                currentItem.classList.add('is-open', 'border-brand-red', 'shadow-[0_4px_20px_rgba(0,0,0,0.06)]');
-                currentItem.classList.remove('border-transparent', 'shadow-[0_4px_15px_rgba(0,0,0,0.03)]');
-
-                // Expand content dynamically based on scrollHeight
-                currentContent.style.maxHeight = currentContent.scrollHeight + "px";
-
-                // Set active icons (- sign and red bg)
-                currentIcon.classList.remove('ph-plus');
-                currentIcon.classList.add('ph-minus');
-
-                currentIconBg.classList.remove('bg-gray-100', 'text-gray-600');
-                currentIconBg.classList.add('bg-brand-red', 'text-white', 'shadow-sm');
-
-                // Set active number (Red bg)
-                currentNum.classList.remove('bg-[#1A1A1A]');
-                currentNum.classList.add('bg-brand-red', 'shadow-sm');
-            }
         });
-    });
 
-    // Ensure the first item's maxHeight is correctly set on load since it starts open
-    const openItem = document.querySelector('.faq-item.is-open .faq-content');
-    if (openItem) {
-        openItem.style.maxHeight = openItem.scrollHeight + "px";
-    }
-});
+        // Ensure the first item's maxHeight is correctly set on load since it starts open
+        const openItem = document.querySelector('.faq-item.is-open .faq-content');
+        if (openItem) {
+            openItem.style.maxHeight = openItem.scrollHeight + "px";
+        }
+    });
 
 
 

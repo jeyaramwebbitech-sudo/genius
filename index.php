@@ -3,82 +3,84 @@
 <!-- Main Content Area -->
 <main class="flex-grow flex flex-col w-full">
 
-    <!-- CLEAN HERO SECTION WITH BANNER BG -->
-    <section id="hero"
-        class="relative bg-[url('assets/img/banner.png')] bg-cover bg-center bg-no-repeat pt-20 pb-24 flex items-center min-h-[85vh]">
+     <!-- CLEAN HERO SECTION WITH BANNER BG -->
+<section id="hero" 
+    class="relative bg-[url('assets/img/banner.png')] bg-cover bg-[center_right_25%] lg:bg-center bg-no-repeat py-16 md:py-24 lg:pt-28 lg:pb-32 flex items-center min-h-[90vh] lg:min-h-[85vh]">
 
-        <!-- Light overlay to ensure text is readable over the banner image -->
-        <!-- <div class="absolute inset-0 bg-white/70 md:bg-white/50 backdrop-blur-[2px] z-0"></div> -->
+    <!-- Responsive Overlay for Text Readability -->
+    <!-- Stronger gradient on mobile, fades out gracefully on desktop -->
+    <div class="absolute inset-0 bg-gradient-to-r from-white/95 via-white/80 to-transparent lg:from-white/70 lg:via-transparent z-0 pointer-events-none"></div>
 
-        <!-- Updated to max-w-7xl for standard sizing -->
-        <div class="max-w-full mx-auto px-6 lg:px-20 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="max-w-[1400px] mx-auto px-5 sm:px-8 lg:px-12 xl:px-16 relative z-10 w-full grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center">
 
-            <!-- Left Content -->
-            <div class="lg:col-span-8 animate-on-scroll">
-                <!-- Subheading -->
-                <span class="text-gray-900 font-bold text-sm tracking-widest uppercase mb-4 block">UNINTERRUPTED
-                    POWER.</span>
+        <!-- Left Content -->
+        <div class="lg:col-span-8 xl:col-span-7 animate-on-scroll">
+            
+            <!-- Subheading -->
+            <span class="text-gray-800 font-bold text-xs sm:text-sm tracking-[0.2em] uppercase mb-4 block">
+                UNINTERRUPTED POWER.
+            </span>
 
-                <!-- Main Heading -->
-                <h1 class="font-display font-bold text-5xl leading-[1.05] mb-6 text-brand-dark">
-                    EVERY MOMENT.<br>
-                    <span class="text-brand-red">EVERY TIME.</span>
-                </h1>
+            <!-- Main Heading -->
+            <h1 class="font-display font-black text-4xl sm:text-5xl lg:text-[4rem] leading-[1.1] mb-5 text-brand-dark tracking-tight">
+                EVERY MOMENT.<br>
+                <span class="text-brand-red">EVERY TIME.</span>
+            </h1>
 
-                <!-- Paragraph -->
-                <p class="text-gray-800 text-lg max-w-lg mb-3 leading-relaxed">
+            <!-- Paragraph -->
+            <p class="text-gray-800 text-lg max-w-lg mb-3 leading-relaxed">
                     Advanced Battery Energy Storage, UPS & Inverter Systems for Homes, Businesses & Industries.
                 </p>
 
-                <!-- Features Grid -->
-                <div
-                    class="flex flex-wrap items-center gap-x-8 gap-y-6 mb-12 bg-white/40 p-4 rounded-xl backdrop-blur-sm border border-white/50 w-fit">
-                    <!-- Feature 1 -->
-                    <div class="flex items-center gap-3">
-                        <div class="text-brand-red flex-shrink-0">
-                            <i class="ph ph-shield-check text-3xl font-light"></i>
-                        </div>
-                        <span class="text-xs font-bold text-gray-900 leading-tight">Smart<br>Monitoring</span>
+            <!-- Features Grid (Glassmorphism) -->
+            <!-- Uses a 2x2 grid on mobile, and 4x1 on desktop -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 lg:gap-8 mb-10 sm:mb-12 bg-white/50 md:bg-white/40 p-4 sm:p-5 rounded-2xl backdrop-blur-md border border-white/60 shadow-[0_8px_30px_rgb(0,0,0,0.06)] w-full md:w-fit">
+                
+                <!-- Feature 1 -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <div class="text-brand-red flex-shrink-0">
+                        <i class="ph ph-shield-check text-2xl sm:text-3xl font-light"></i>
                     </div>
-                    <!-- Feature 2 -->
-                    <div class="flex items-center gap-3">
-                        <div class="text-brand-red flex-shrink-0">
-                            <i class="ph ph-shield-star text-3xl font-light"></i>
-                        </div>
-                        <span class="text-xs font-bold text-gray-900 leading-tight">High<br>Efficiency</span>
-                    </div>
-                    <!-- Feature 3 -->
-                    <div class="flex items-center gap-3">
-                        <div class="text-brand-red flex-shrink-0">
-                            <i class="ph ph-shield-plus text-3xl font-light"></i>
-                        </div>
-                        <span class="text-xs font-bold text-gray-900 leading-tight">Total<br>Protection</span>
-                    </div>
-                    <!-- Feature 4 -->
-                    <div class="flex items-center gap-3">
-                        <div class="text-brand-red flex-shrink-0">
-                            <i class="ph ph-shield-slash text-3xl font-light"></i>
-                        </div>
-                        <span class="text-xs font-bold text-gray-900 leading-tight">Zero<br>Downtime</span>
-                    </div>
+                    <span class="text-[11px] sm:text-xs font-bold text-gray-900 leading-tight">Smart<br>Monitoring</span>
                 </div>
-
-                <!-- Action Buttons -->
-                <div class="flex flex-wrap items-center gap-4">
-                    <a href="#"
-                        class="bg-brand-red text-white text-xs font-bold tracking-wide uppercase py-3 px-5 rounded-md flex items-center gap-2 hover:bg-brand-redHover transition-colors shadow-lg shadow-brand-red/30 border border-brand-red">
-                        EXPLORE SOLUTIONS <i class="ph ph-arrow-right text-base"></i>
-                    </a>
-                    <a href="#"
-                        class="bg-white/90 backdrop-blur-md text-gray-900 text-xs font-bold tracking-wide uppercase py-3 px-5 rounded-md flex items-center gap-2 hover:bg-white transition-colors border border-gray-300 shadow-sm">
-                        TALK TO EXPERT <i class="ph ph-arrow-right text-base"></i>
-                    </a>
+                <!-- Feature 2 -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <div class="text-brand-red flex-shrink-0">
+                        <i class="ph ph-shield-star text-2xl sm:text-3xl font-light"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-bold text-gray-900 leading-tight">High<br class="hidden lg:inline-block"> Efficiency</span>
                 </div>
+                <!-- Feature 3 -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <div class="text-brand-red flex-shrink-0">
+                        <i class="ph ph-shield-plus text-2xl sm:text-3xl font-light"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-bold text-gray-900 leading-tight">Total<br class="hidden lg:inline-block"> Protection</span>
+                </div>
+                <!-- Feature 4 -->
+                <div class="flex items-center gap-2.5 sm:gap-3">
+                    <div class="text-brand-red flex-shrink-0">
+                        <i class="ph ph-shield-slash text-2xl sm:text-3xl font-light"></i>
+                    </div>
+                    <span class="text-[11px] sm:text-xs font-bold text-gray-900 leading-tight">Zero<br class="hidden lg:inline-block"> Downtime</span>
+                </div>
+                
             </div>
 
+            <!-- Action Buttons -->
+            <!-- Stacks full-width on mobile, side-by-side on sm+ screens -->
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4">
+                <a href="#services" class="bg-brand-red text-white text-xs sm:text-[13px] font-bold tracking-wide uppercase py-3.5 sm:py-3 px-6 rounded-lg flex items-center justify-center gap-2 hover:bg-brand-redHover transition-colors shadow-lg shadow-brand-red/30 border border-brand-red">
+                    EXPLORE SOLUTIONS <i class="ph ph-arrow-right text-base"></i>
+                </a>
+                <a href="contact.php" class="bg-white/90 backdrop-blur-md text-gray-900 text-xs sm:text-[13px] font-bold tracking-wide uppercase py-3.5 sm:py-3 px-6 rounded-lg flex items-center justify-center gap-2 hover:bg-white transition-colors border border-gray-200 shadow-sm">
+                    TALK TO EXPERT <i class="ph ph-arrow-right text-base text-gray-500 transition-transform group-hover:translate-x-1"></i>
+                </a>
+            </div>
 
         </div>
-    </section>
+    </div>
+</section>
 
 
     <!-- Added max-w-7xl to perfectly align with the hero content and -mt-12 to overlap properly -->
@@ -101,7 +103,7 @@
                 </div>
                 <div>
                     <h4 class="font-display font-bold text-2xl text-gray-900 leading-tight">25+</h4>
-                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">Years of<br>Experience</p>
+                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">Years of <br class="hidden lg:inline-block"> Experience</p>
                 </div>
             </div>
 
@@ -122,7 +124,7 @@
                 </div>
                 <div>
                     <h4 class="font-display font-bold text-2xl text-gray-900 leading-tight">15,000+</h4>
-                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">Successful<br>Installations
+                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">Successful<br class="hidden lg:inline-block"> Installations
                     </p>
                 </div>
             </div>
@@ -144,7 +146,7 @@
                 </div>
                 <div>
                     <h4 class="font-display font-bold text-2xl text-gray-900 leading-tight">99.8%</h4>
-                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">System<br>Reliability</p>
+                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">System<br class="hidden lg:inline-block"> Reliability</p>
                 </div>
             </div>
 
@@ -165,7 +167,7 @@
                 </div>
                 <div>
                     <h4 class="font-display font-bold text-2xl text-gray-900 leading-tight">24/7</h4>
-                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">Service &<br>Support</p>
+                    <p class="text-xs text-gray-500 font-medium leading-tight mt-0.5">Service &<br class="hidden lg:inline-block"> Support</p>
                 </div>
             </div>
 
@@ -177,7 +179,7 @@
         <div class="max-w-[1400px] mx-auto ">
             <!-- Main Container -->
             <div
-                class="bg-[#1f1f1f] border border-gray-200/80 shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex flex-col lg:flex-row overflow-hidden">
+                class="bg-[#1f1f1f] shadow-[0_8px_30px_rgb(0,0,0,0.04)] flex flex-col lg:flex-row overflow-hidden">
 
                 <div class="relative w-full lg:w-[45%] flex-shrink-0 bg-brand-red"
                     style="clip-path: polygon(0 0, 100% 0, calc(100% - 60px) 100%, 0 100%);">
@@ -202,7 +204,7 @@
                         <!-- Title -->
                         <h2
                             class="font-display font-bold text-white text-3xl lg:text-[32px] leading-[1.15] mb-4 tracking-tight">
-                            Energy Solutions<br>
+                            Energy Solutions<br class="hidden lg:inline-block"> 
                             That Drive a <span class="text-brand-red">Better Tomorrow</span>
                         </h2>
 
@@ -215,7 +217,7 @@
                             We combine advanced technology, global expertise and a customer-first approach to
                             deliver energy solutions that are efficient, reliable and future-ready.
                         </p>
-                        <a href="#"
+                        <a href="about.php"
                             class="bg-brand-red max-w-fit mt-4 text-white text-xs font-bold tracking-wide uppercase py-3 px-5 rounded-md flex items-center gap-2 hover:bg-brand-redHover transition-colors shadow-lg shadow-brand-red/30 border border-brand-red">
                             Know More About Us <i class="ph ph-arrow-right text-base"></i>
                         </a>
@@ -259,25 +261,25 @@
             </div>
 
             <!-- Services Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 lg:gap-8">
 
                 <!-- Card 1: Solar Power -->
                 <div
-                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll cursor-pointer">
+                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll">
                     <!-- Left Content -->
                     <div class="relative z-10 w-full max-w-[60%] p-6 lg:p-7 h-full flex flex-col">
                         <div class="flex items-start gap-4 mb-3">
 
                             <div class="pt-1">
                                 <h3 class="font-display font-bold text-[15px] leading-[1.2] tracking-wide">
-                                    <span class="text-brand-red">SOLAR POWER</span><br>
+                                    <span class="text-brand-red">SOLAR POWER</span><br class="hidden lg:inline-block"> 
                                     <span class="text-gray-900">SOLUTIONS</span>
                                 </h3>
                             </div>
                         </div>
                         <p class="text-[12px] text-gray-500 mb-4 leading-relaxed pr-2 font-medium">High-efficiency
                             solar systems designed for maximum performance and long-term savings.</p>
-                        <a href="#"
+                        <a href="solar-energy-solutions.php"
                             class="bg-white/90 max-w-fit backdrop-blur-md text-gray-900 text-xs font-semibold tracking-wide py-1 px-2 rounded-md flex items-center gap-2 hover:bg-white transition-colors border border-gray-300 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-colors duration-300">
                             View Details <i class="ph ph-arrow-right text-base"></i>
                         </a>
@@ -293,20 +295,20 @@
 
                 <!-- Card 2: Battery Energy -->
                 <div
-                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll cursor-pointer">
+                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll">
                     <div class="relative z-10 w-full max-w-[60%] p-6 lg:p-7 h-full flex flex-col">
                         <div class="flex items-start gap-4 mb-3">
 
                             <div class="pt-1">
                                 <h3 class="font-display font-bold text-[15px] leading-[1.2] tracking-wide">
-                                    <span class="text-brand-red">BATTERY ENERGY</span><br>
+                                    <span class="text-brand-red">BATTERY ENERGY</span><br class="hidden lg:inline-block"> 
                                     <span class="text-gray-900">STORAGE</span>
                                 </h3>
                             </div>
                         </div>
                         <p class="text-[12px] text-gray-500 mb-4 leading-relaxed pr-2 font-medium">Advanced battery
                             systems for reliable backup, energy storage and optimized power usage.</p>
-                        <a href="#"
+                        <a href="battery-solutions.php"
                             class="bg-white/90 max-w-fit backdrop-blur-md text-gray-900 text-xs font-semibold tracking-wide py-1 px-2 rounded-md flex items-center gap-2 hover:bg-white transition-colors border border-gray-300 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-colors duration-300">
                             View Details <i class="ph ph-arrow-right text-base"></i>
                         </a>
@@ -318,87 +320,30 @@
                         </div>
                     </div>
 
-                </div>
-
-                <!-- Card 3: UPS & Inverter -->
-                <div
-                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll cursor-pointer">
-                    <div class="relative z-10 w-full max-w-[60%] p-6 lg:p-7 h-full flex flex-col">
-                        <div class="flex items-start gap-4 mb-3">
-
-                            <div class="pt-1">
-                                <h3 class="font-display font-bold text-[15px] leading-[1.2] tracking-wide">
-                                    <span class="text-brand-red">UPS & INVERTER</span><br>
-                                    <span class="text-gray-900">SYSTEMS</span>
-                                </h3>
-                            </div>
-                        </div>
-                        <p class="text-[12px] text-gray-500 mb-4 leading-relaxed pr-2 font-medium">Uninterrupted
-                            power solutions to keep your operations running smoothly, 24/7.</p>
-                        <a href="#"
-                            class="bg-white/90 max-w-fit backdrop-blur-md text-gray-900 text-xs font-semibold tracking-wide py-1 px-2 rounded-md flex items-center gap-2 hover:bg-white transition-colors border border-gray-300 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-colors duration-300">
-                            View Details <i class="ph ph-arrow-right text-base"></i>
-                        </a>
-                    </div>
-                    <div class="absolute top-0 right-0 w-[55%] h-full z-0">
-                        <div class="w-full h-full bg-white flex items-center justify-center">
-                            <img src="assets/img/service/ups.png" alt="UPS Systems"
-                                class="w-full h-full object-cover mix-blend-multiply group-hover:scale-105 transition-transform duration-700">
-                        </div>
-                    </div>
-
-                </div>
-
-                <!-- Card 4: Industrial Power -->
-                <div
-                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll cursor-pointer">
-                    <div class="relative z-10 w-full max-w-[60%] p-6 lg:p-7 h-full flex flex-col">
-                        <div class="flex items-start gap-4 mb-3">
-
-                            <div class="pt-1">
-                                <h3 class="font-display font-bold text-[15px] leading-[1.2] tracking-wide">
-                                    <span class="text-brand-red">INDUSTRIAL POWER</span><br>
-                                    <span class="text-gray-900">SOLUTIONS</span>
-                                </h3>
-                            </div>
-                        </div>
-                        <p class="text-[12px] text-gray-500 mb-4 leading-relaxed pr-2 font-medium">Tailored energy
-                            systems for industries to ensure maximum efficiency and operational continuity.</p>
-                        <a href="#"
-                            class="bg-white/90 max-w-fit backdrop-blur-md text-gray-900 text-xs font-semibold tracking-wide py-1 px-2 rounded-md flex items-center gap-2 hover:bg-white transition-colors border border-gray-300 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-colors duration-300">
-                            View Details <i class="ph ph-arrow-right text-base"></i>
-                        </a>
-                    </div>
-                    <div class="absolute top-0 right-0 w-[55%] h-full z-0">
-                        <img src="assets/img/service/industrial.png" alt="Industrial Power"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-                    </div>
-
-                </div>
+                </div>  
 
                 <!-- Card 5: EV Charging -->
                 <div
-                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll delay-100 cursor-pointer">
+                    class="relative bg-white rounded-[20px] border border-red-100 shadow-[0_4px_24px_rgb(0,0,0,0.04)] overflow-hidden h-[240px] group hover:shadow-[0_8px_32px_rgb(0,0,0,0.08)] transition-all duration-300 animate-on-scroll delay-100">
                     <div class="relative z-10 w-full max-w-[60%] p-6 lg:p-7 h-full flex flex-col">
                         <div class="flex items-start gap-4 mb-3">
 
                             <div class="pt-1">
                                 <h3 class="font-display font-bold text-[15px] leading-[1.2] tracking-wide">
-                                    <span class="text-brand-red">EV CHARGING</span><br>
-                                    <span class="text-gray-900">SOLUTIONS</span>
+                                    <span class="text-brand-red">WATER</span><br class="hidden lg:inline-block"> 
+                                    <span class="text-gray-900">TREATMENT</span>
                                 </h3>
                             </div>
                         </div>
-                        <p class="text-[12px] text-gray-500 mb-4 leading-relaxed pr-2 font-medium">Smart and
-                            reliable EV charging infrastructure for a green and sustainable future.</p>
-                        <a href="#"
+                        <p class="text-[12px] text-gray-500 mb-4 leading-relaxed pr-2 font-medium">Advanced water treatment solutions for safe, clean, and sustainable water.</p>
+                        <a href="water-treatments.php"
                             class="bg-white/90 max-w-fit backdrop-blur-md text-gray-900 text-xs font-semibold tracking-wide py-1 px-2 rounded-md flex items-center gap-2 hover:bg-white transition-colors border border-gray-300 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-colors duration-300">
                             View Details <i class="ph ph-arrow-right text-base"></i>
                         </a>
                     </div>
-                    <div class="absolute top-0 right-0 w-[55%] h-full z-0">
-                        <img src="assets/img/service/ev.png" alt="EV Charging"
-                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute top-0 right-0 w-[55%] h-full z-0 flex justify-end">
+                        <img src="assets/img/water-soft.png" alt="EV Charging"
+                            class="w-[260px] h-full object-cover group-hover:scale-105 transition-transform duration-700">
                     </div>
 
                 </div>
@@ -410,14 +355,14 @@
                         <div class="flex items-start gap-4 mb-3">
                             <div class="pt-1">
                                 <h3 class="font-display font-bold text-[15px] leading-[1.2] tracking-wide">
-                                    <span class="text-brand-red">SOLAR WATER</span><br>
+                                    <span class="text-brand-red">SOLAR WATER</span><br class="hidden lg:inline-block"> 
                                     <span class="text-gray-900">HEATING</span>
                                 </h3>
                             </div>
                         </div>
                         <p class="text-[12px] text-gray-500 mb-4 leading-relaxed pr-2 font-medium">Eco-friendly
                             solar water heating systems for homes, hotels, hospitals and industries.</p>
-                        <a href="#"
+                        <a href="water-heaters.php"
                             class="bg-white/90 max-w-fit backdrop-blur-md text-gray-900 text-xs font-semibold tracking-wide py-1 px-2 rounded-md flex items-center gap-2 hover:bg-white transition-colors border border-gray-300 shadow-sm group-hover:bg-brand-red group-hover:text-white transition-colors duration-300">
                             View Details <i class="ph ph-arrow-right text-base"></i>
                         </a>
@@ -550,7 +495,7 @@
                                 <i class="ph ph-map-trifold text-3xl"></i>
                             </div>
                             <h4 class="font-display font-bold text-[28px] text-gray-900 mb-0.5">25+</h4>
-                            <p class="text-[12px] text-gray-800 font-semibold tracking-wide">States<br>Served</p>
+                            <p class="text-[12px] text-gray-800 font-semibold tracking-wide">States<br class="hidden lg:inline-block"> Served</p>
                         </div>
 
                         <!-- Center Block: Installations (Red, Pointed House-Shape Top) -->
@@ -560,7 +505,7 @@
                                 class="font-display font-bold text-[2rem] sm:text-[2.25rem] text-white mb-1.5 leading-none mt-6 shadow-sm">
                                 15000+</h4>
                             <p class="text-[12px] sm:text-[13px] text-white/95 font-semibold tracking-wide">
-                                Installations<br>Completed</p>
+                                Installations<br class="hidden lg:inline-block"> Completed</p>
                             <!-- Inner highlight overlay -->
                             <div class="absolute inset-0 bg-gradient-to-b from-white/10 to-transparent pointer-events-none"
                                 style="clip-path: polygon(50% 0%, 100% 12%, 100% 100%, 0% 100%, 0% 12%);"></div>
@@ -573,7 +518,7 @@
                                 <i class="ph ph-factory text-3xl"></i>
                             </div>
                             <h4 class="font-display font-bold text-[28px] text-gray-900 mb-0.5">500+</h4>
-                            <p class="text-[12px] text-gray-800 font-semibold tracking-wide">Projects<br>Delivered
+                            <p class="text-[12px] text-gray-800 font-semibold tracking-wide">Projects<br class="hidden lg:inline-block"> Delivered
                             </p>
                         </div>
 
@@ -745,259 +690,202 @@
         </div>
     </section>
 
-    <!-- FAQS SECTION -->
-    <section id="faqs" class="relative py-10  bg-[#FAFAFA] overflow-clip">
+ <!-- FAQS SECTION -->
+<section id="faqs" class="relative py-10 bg-[#FAFAFA] overflow-clip">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
 
+        <!-- Left Column: Titles & Features -->
+        <div class="lg:col-span-5 animate-on-scroll lg:sticky top-28 self-start">
 
-        <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-
-            <!-- Left Column: Titles & Features -->
-            <div class="lg:col-span-5 animate-on-scroll sticky top-10 self-start">
-
-                <!-- Subheading -->
-                <div class="flex items-center gap-3 mb-4">
-                    <span class="text-brand-red font-bold text-xs tracking-widest uppercase">FAQS</span>
-                    <div class="h-px w-12 bg-brand-red"></div>
-                </div>
-
-                <!-- Main Title -->
-                <h2
-                    class="font-display font-bold text-[2.5rem] lg:text-[3rem] leading-[1.05] text-brand-dark mb-4 tracking-tight">
-                    Frequently<br>
-                    Asked <span class="text-brand-red">Questions</span>
-                </h2>
-
-                <!-- Bottom Red Line Decor -->
-                <div class="h-[3px] w-12 bg-brand-red mb-6 rounded-full"></div>
-
-                <!-- Description -->
-                <p class="text-gray-600 text-[15px] leading-relaxed mb-10 max-w-sm font-medium">
-                    Find answers to the most common questions about our products, services and solutions.
-                </p>
-
-                <a href="#"
-                    class="bg-brand-red max-w-fit mt-4 text-white text-xs font-bold tracking-wide uppercase py-3 px-5 rounded-md flex items-center gap-2 hover:bg-brand-redHover transition-colors shadow-lg shadow-brand-red/30 border border-brand-red">
-                    Ask a Question <i class="ph ph-arrow-right text-base"></i>
-                </a>
-
+            <!-- Subheading -->
+            <div class="flex items-center gap-3 mb-4">
+                <span class="text-brand-red font-bold text-xs tracking-widest uppercase">FAQS</span>
+                <div class="h-px w-12 bg-brand-red"></div>
             </div>
 
-            <!-- Right Column: Accordion FAQS -->
-            <div class="lg:col-span-7 relative z-20">
+            <!-- Main Title -->
+            <h2 class="font-display font-bold text-4xl text-brand-dark mb-5 tracking-tight">
+                Frequently<br class="hidden lg:inline-block"> 
+                Asked <span class="text-brand-red">Questions</span>
+            </h2>
 
-                <div id="faq-accordion" class="space-y-4">
+            <!-- Bottom Red Line Decor -->
+            <div class="h-[3px] w-12 bg-brand-red mb-6 rounded-full"></div>
 
-                    <!-- FAQ Item 1 (Open by Default) -->
-                    <div
-                        class="faq-item is-open bg-white rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.06)] border-l-4 border-brand-red overflow-hidden transition-all duration-300">
-                        <button
-                            class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
-                            <div class="flex items-center gap-4 md:gap-5">
-                                <div
-                                    class="faq-num w-10 h-10 rounded-full bg-brand-red text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 shadow-sm flex-shrink-0">
-                                    01</div>
-                                <span
-                                    class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">What
-                                    products and solutions does Genius offer?</span>
+            <!-- Description -->
+            <p class="text-gray-600 text-[15px] leading-relaxed mb-10 max-w-sm font-medium">
+                Find answers to the most common questions about our products, services and solutions.
+            </p>
+
+            <a href="contact.php" class="bg-brand-red max-w-fit mt-4 text-white text-xs font-bold tracking-wide uppercase py-3 px-5 rounded-md flex items-center gap-2 hover:bg-brand-redHover transition-colors shadow-lg shadow-brand-red/30 border border-brand-red">
+                Ask a Question <i class="ph ph-arrow-right text-base"></i>
+            </a>
+
+        </div>
+
+        <!-- Right Column: Accordion FAQS -->
+        <div class="lg:col-span-7 relative z-20">
+
+            <div id="faq-accordion" class="space-y-4">
+
+                <!-- FAQ Item 1 (Open by Default) -->
+                <div class="faq-item is-open bg-white rounded-xl shadow-[0_4px_20px_rgba(0,0,0,0.06)] border-l-4 border-brand-red overflow-hidden transition-all duration-300">
+                    <button class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
+                        <div class="flex items-center gap-4 md:gap-5">
+                            <div class="faq-num w-10 h-10 rounded-full bg-brand-red text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 shadow-sm flex-shrink-0">
+                                01
                             </div>
-                            <div
-                                class="faq-icon w-8 h-8 rounded-full bg-brand-red text-white flex items-center justify-center transition-colors duration-300 flex-shrink-0 shadow-sm">
-                                <i class="ph ph-minus font-bold text-sm"></i>
+                            <span class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">What products and solutions does Genius offer?</span>
+                        </div>
+                        <div class="faq-icon w-8 h-8 rounded-full bg-brand-red text-white flex items-center justify-center transition-colors duration-300 flex-shrink-0 shadow-sm">
+                            <i class="ph ph-minus font-bold text-sm"></i>
+                        </div>
+                    </button>
+                    <!-- Content Area (FIXED: Added max-h-0 and removed inline style) -->
+                    <div class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
+                        <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
+                            <!-- Faint red icon circle -->
+                            <div class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
+                                <i class="ph ph-solar-panel text-[28px]"></i>
                             </div>
-                        </button>
-                        <!-- Content Area -->
-                        <div class="faq-content overflow-hidden transition-[max-height] duration-500 ease-in-out"
-                            style="max-height: 500px;">
-                            <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
-                                <!-- Faint red icon circle -->
-                                <div
-                                    class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
-                                    <i class="ph ph-solar-panel text-[28px]"></i>
-                                </div>
-                                <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
-                                    We offer a wide range of energy solutions including solar systems, battery
-                                    storage, UPS, inverters, and power backup solutions for residential, commercial
-                                    and industrial applications.
-                                </p>
-                            </div>
+                            <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
+                                We offer a wide range of energy solutions including solar systems, battery storage, UPS, inverters, and power backup solutions for residential, commercial and industrial applications.
+                            </p>
                         </div>
                     </div>
-
-                    <!-- FAQ Item 2 -->
-                    <div
-                        class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
-                        <button
-                            class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
-                            <div class="flex items-center gap-4 md:gap-5">
-                                <div
-                                    class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
-                                    02</div>
-                                <span
-                                    class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">Are
-                                    your systems suitable for both homes and businesses?</span>
-                            </div>
-                            <div
-                                class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
-                                <i class="ph ph-plus font-bold text-sm"></i>
-                            </div>
-                        </button>
-                        <div
-                            class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
-                            <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
-                                <div
-                                    class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
-                                    <i class="ph ph-buildings text-[28px]"></i>
-                                </div>
-                                <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
-                                    Yes, our energy systems are highly scalable and can be customized to meet the
-                                    power demands of individual households as well as large-scale industrial
-                                    complexes.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ Item 3 -->
-                    <div
-                        class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
-                        <button
-                            class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
-                            <div class="flex items-center gap-4 md:gap-5">
-                                <div
-                                    class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
-                                    03</div>
-                                <span
-                                    class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">How
-                                    long does installation take?</span>
-                            </div>
-                            <div
-                                class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
-                                <i class="ph ph-plus font-bold text-sm"></i>
-                            </div>
-                        </button>
-                        <div
-                            class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
-                            <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
-                                <div
-                                    class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
-                                    <i class="ph ph-clock text-[28px]"></i>
-                                </div>
-                                <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
-                                    Installation times vary depending on the complexity of the project. Standard
-                                    residential systems typically take 1-3 days, while larger commercial projects
-                                    may take several weeks.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ Item 4 -->
-                    <div
-                        class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
-                        <button
-                            class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
-                            <div class="flex items-center gap-4 md:gap-5">
-                                <div
-                                    class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
-                                    04</div>
-                                <span
-                                    class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">Do
-                                    you provide after-sales support?</span>
-                            </div>
-                            <div
-                                class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
-                                <i class="ph ph-plus font-bold text-sm"></i>
-                            </div>
-                        </button>
-                        <div
-                            class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
-                            <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
-                                <div
-                                    class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
-                                    <i class="ph ph-wrench text-[28px]"></i>
-                                </div>
-                                <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
-                                    Absolutely. We offer comprehensive 24/7 after-sales support, maintenance
-                                    contracts, and rapid response teams to ensure your system operates at peak
-                                    efficiency.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ Item 5 -->
-                    <div
-                        class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
-                        <button
-                            class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
-                            <div class="flex items-center gap-4 md:gap-5">
-                                <div
-                                    class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
-                                    05</div>
-                                <span
-                                    class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">What
-                                    is the warranty on your products?</span>
-                            </div>
-                            <div
-                                class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
-                                <i class="ph ph-plus font-bold text-sm"></i>
-                            </div>
-                        </button>
-                        <div
-                            class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
-                            <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
-                                <div
-                                    class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
-                                    <i class="ph ph-shield-star text-[28px]"></i>
-                                </div>
-                                <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
-                                    Our products come with industry-leading warranties. Solar panels typically carry
-                                    a 25-year performance warranty, while inverters and batteries range from 5 to 10
-                                    years depending on the model.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- FAQ Item 6 -->
-                    <div
-                        class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
-                        <button
-                            class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
-                            <div class="flex items-center gap-4 md:gap-5">
-                                <div
-                                    class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
-                                    06</div>
-                                <span
-                                    class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">Can
-                                    I get a customized energy solution?</span>
-                            </div>
-                            <div
-                                class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
-                                <i class="ph ph-plus font-bold text-sm"></i>
-                            </div>
-                        </button>
-                        <div
-                            class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
-                            <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
-                                <div
-                                    class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
-                                    <i class="ph ph-sliders-horizontal text-[28px]"></i>
-                                </div>
-                                <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
-                                    Yes, our engineering team specializes in designing bespoke energy solutions
-                                    tailored precisely to your energy consumption profiles, space availability, and
-                                    budget requirements.
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
                 </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
+                    <button class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
+                        <div class="flex items-center gap-4 md:gap-5">
+                            <div class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
+                                02
+                            </div>
+                            <span class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">Are your systems suitable for both homes and businesses?</span>
+                        </div>
+                        <div class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
+                            <i class="ph ph-plus font-bold text-sm"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
+                        <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
+                            <div class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
+                                <i class="ph ph-buildings text-[28px]"></i>
+                            </div>
+                            <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
+                                Yes, our energy systems are highly scalable and can be customized to meet the power demands of individual households as well as large-scale industrial complexes.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
+                    <button class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
+                        <div class="flex items-center gap-4 md:gap-5">
+                            <div class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
+                                03
+                            </div>
+                            <span class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">How long does installation take?</span>
+                        </div>
+                        <div class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
+                            <i class="ph ph-plus font-bold text-sm"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
+                        <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
+                            <div class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
+                                <i class="ph ph-clock text-[28px]"></i>
+                            </div>
+                            <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
+                                Installation times vary depending on the complexity of the project. Standard residential systems typically take 1-3 days, while larger commercial projects may take several weeks.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
+                    <button class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
+                        <div class="flex items-center gap-4 md:gap-5">
+                            <div class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
+                                04
+                            </div>
+                            <span class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">Do you provide after-sales support?</span>
+                        </div>
+                        <div class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
+                            <i class="ph ph-plus font-bold text-sm"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
+                        <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
+                            <div class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
+                                <i class="ph ph-wrench text-[28px]"></i>
+                            </div>
+                            <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
+                                Absolutely. We offer comprehensive 24/7 after-sales support, maintenance contracts, and rapid response teams to ensure your system operates at peak efficiency.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
+                    <button class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
+                        <div class="flex items-center gap-4 md:gap-5">
+                            <div class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
+                                05
+                            </div>
+                            <span class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">What is the warranty on your products?</span>
+                        </div>
+                        <div class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
+                            <i class="ph ph-plus font-bold text-sm"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
+                        <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
+                            <div class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
+                                <i class="ph ph-shield-star text-[28px]"></i>
+                            </div>
+                            <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
+                                Our products come with industry-leading warranties. Solar panels typically carry a 25-year performance warranty, while inverters and batteries range from 5 to 10 years depending on the model.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 6 -->
+                <div class="faq-item bg-white rounded-xl shadow-[0_4px_15px_rgba(0,0,0,0.03)] border-l-4 border-transparent overflow-hidden transition-all duration-300">
+                    <button class="faq-header w-full flex items-center justify-between p-5 md:p-6 text-left focus:outline-none">
+                        <div class="flex items-center gap-4 md:gap-5">
+                            <div class="faq-num w-10 h-10 rounded-full bg-[#1A1A1A] text-white flex items-center justify-center font-display font-bold text-sm transition-colors duration-300 flex-shrink-0">
+                                06
+                            </div>
+                            <span class="font-bold text-gray-900 text-[15px] md:text-[17px] pr-4 tracking-tight">Can I get a customized energy solution?</span>
+                        </div>
+                        <div class="faq-icon w-8 h-8 rounded-full bg-gray-100 text-gray-600 flex items-center justify-center transition-colors duration-300 flex-shrink-0">
+                            <i class="ph ph-plus font-bold text-sm"></i>
+                        </div>
+                    </button>
+                    <div class="faq-content max-h-0 overflow-hidden transition-[max-height] duration-500 ease-in-out">
+                        <div class="p-5 md:p-6 pt-0 pl-[76px] md:pl-[84px] pb-8 flex items-start gap-4">
+                            <div class="w-[52px] h-[52px] rounded-full bg-red-50 text-brand-red flex items-center justify-center flex-shrink-0 shadow-inner border border-red-100">
+                                <i class="ph ph-sliders-horizontal text-[28px]"></i>
+                            </div>
+                            <p class="text-[14px] text-gray-600 leading-relaxed pt-1.5 font-medium pr-2">
+                                Yes, our engineering team specializes in designing bespoke energy solutions tailored precisely to your energy consumption profiles, space availability, and budget requirements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
+ 
     <!-- READY TO POWER / CTA SECTION -->
     <section id="cta-section" class="py-16 bg-[#FAFAFA] relative overflow-hidden">
         <div class="max-w-[1400px] mx-auto px-6 lg:px-8">
@@ -1026,7 +914,7 @@
 
                         <!-- Main Heading -->
                         <h2 class="font-display font-bold text-4xl leading-[1.1] text-white mb-6 tracking-tight">
-                            Ready to Power a <br>
+                            Ready to Power a <br class="hidden lg:inline-block"> 
                             <span class="text-brand-red">Smarter</span> Tomorrow?
                         </h2>
 
@@ -1040,7 +928,7 @@
                         <div class="flex flex-wrap items-center gap-8">
 
                             <!-- Primary Button (Get in Touch) -->
-                            <a href="#"
+                            <a href="contact.php"
                                 class="group relative inline-flex items-center gap-4 bg-gradient-to-r from-[#E51921] to-[#990000] p-1.5 pl-7 rounded-full shadow-[0_0_20px_rgba(229,25,33,0.3)] border border-white/10 hover:shadow-[0_0_30px_rgba(229,25,33,0.5)] transition-all duration-300">
                                 <span class="text-white text-[13px] font-bold tracking-wide uppercase">GET IN
                                     TOUCH</span>
@@ -1061,7 +949,7 @@
                                         Now</p>
                                     <h4
                                         class="font-display font-bold text-lg text-white tracking-wide leading-none">
-                                        +91 99940 84444</h4>
+                                        +91 999 444 1200</h4>
                                 </div>
                             </div>
 
@@ -1100,7 +988,7 @@
 
                 <!-- Subtitle -->
                 <p class="text-gray-700 text-base font-normal max-w-2xl mx-auto">
-                    Here's what our clients say about partnering with Genius<br class="hidden sm:block"> for their
+                    Here's what our clients say about partnering with Genius<br class="hidden sm:inline-block"> for their
                     energy solutions.
                 </p>
             </div>
@@ -1138,7 +1026,7 @@
                                         <h4 class="font-bold text-gray-900 text-[15px] mb-0.5 tracking-tight">Ramesh
                                             Kumar</h4>
                                         <p class="text-[12px] text-gray-500 font-medium leading-tight">Project
-                                            Manager<br>Sunrise Industries</p>
+                                            Manager<br class="hidden lg:inline-block"> Sunrise Industries</p>
                                     </div>
                                 </div>
 
@@ -1174,7 +1062,7 @@
                                         <h4 class="font-bold text-gray-900 text-[15px] mb-0.5 tracking-tight">Arvind
                                             Sharma</h4>
                                         <p class="text-[12px] text-gray-500 font-medium leading-tight">Head of
-                                            Operations<br>TechnoBuild Pvt. Ltd.</p>
+                                            Operations<br class="hidden lg:inline-block"> TechnoBuild Pvt. Ltd.</p>
                                     </div>
                                 </div>
 
@@ -1210,7 +1098,7 @@
                                         <h4 class="font-bold text-gray-900 text-[15px] mb-0.5 tracking-tight">Priya
                                             Nair</h4>
                                         <p class="text-[12px] text-gray-500 font-medium leading-tight">Managing
-                                            Director<br>Nair Infra Solutions</p>
+                                            Director<br class="hidden lg:inline-block"> Nair Infra Solutions</p>
                                     </div>
                                 </div>
 
@@ -1245,7 +1133,7 @@
                                         <h4 class="font-bold text-gray-900 text-[15px] mb-0.5 tracking-tight">Suresh
                                             Menon</h4>
                                         <p class="text-[12px] text-gray-500 font-medium leading-tight">Plant
-                                            Head<br>Apex Manufacturing</p>
+                                            Head<br class="hidden lg:inline-block"> Apex Manufacturing</p>
                                     </div>
                                 </div>
 

@@ -52,32 +52,27 @@
 
                 <!-- Column 2: Company -->
                 <div class="lg:col-span-2">
-                    <h4 class="text-white font-bold text-[15px] tracking-wide mb-6 relative pt-3">
-                        <span class="absolute top-0 left-0 w-8 h-[2px] bg-brand-red"></span>
+                    <h4 class="text-white font-bold text-[15px] tracking-wide mb-6 relative pb-3">
+                        <span class="absolute bottom-0 left-0 w-8 h-[2px] bg-brand-red"></span>
                         QUICK LINKS
                     </h4>
                     <ul class="space-y-4">
-                        <li><a href="#"
+                        <li><a href="index.php"
                                 class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Home
                                 <i
                                     class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
                         </li>
-                        <li><a href="#"
+                        <li><a href="about.php"
                                 class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">About
                                 Us <i
                                     class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
-                        </li>
-                        <li><a href="#"
-                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Services
+                        </li> 
+                        <li><a href="index.php#services"
+                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Solutions
                                 <i
                                     class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
                         </li>
-                        <li><a href="#"
-                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Projects
-                                <i
-                                    class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
-                        </li>
-                        <li><a href="#"
+                        <li><a href="contact.php"
                                 class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Contact
                                 Us <i
                                     class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
@@ -87,43 +82,38 @@
 
                 <!-- Column 3: Solutions -->
                 <div class="lg:col-span-2 ">
-                    <h4 class="text-white font-bold text-[15px] tracking-wide mb-6 relative pt-3">
-                        <span class="absolute top-0 left-0 w-8 h-[2px] bg-brand-red"></span>
+                    <h4 class="text-white font-bold text-[15px] tracking-wide mb-6 relative pb-3">
+                        <span class="absolute bottom-0 left-0 w-8 h-[2px] bg-brand-red"></span>
                         SOLUTIONS
                     </h4>
                     <ul class="space-y-4">
-                        <li><a href="#"
-                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Power
-                                Generation <i
-                                    class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
+                        <li><a href="solar-energy-solutions.php"
+                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">
+                                Solar Energy Solutions
+                                <i class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
                         </li>
-                        <li><a href="#"
-                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Power
-                                Distribution <i
-                                    class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
+                         <li><a href="water-heaters.php"
+                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">
+                                Water Heaters
+                                <i class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
                         </li>
-                        <li><a href="#"
-                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Electrical
-                                Solutions <i
-                                    class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
+                        <li><a href="battery-solutions.php"
+                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">
+                                Battery Solutions
+                                <i class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
                         </li>
-                        <li><a href="#"
-                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Energy
-                                Management <i
-                                    class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
-                        </li>
-                        <li><a href="#"
-                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">Solar
-                                Solutions <i
-                                    class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
+                        <li><a href="water-treatments.php"
+                                class="text-[13px] text-gray-400 hover:text-brand-red transition-colors flex items-center justify-between group">
+                                Water Treatments
+                                <i class="ph ph-caret-right text-gray-600 group-hover:text-brand-red transition-colors"></i></a>
                         </li>
                     </ul>
                 </div>
 
                 <!-- Column 5: Contact Us -->
                 <div class="lg:col-span-4">
-                    <h4 class="text-white font-bold text-[15px] tracking-wide mb-6 relative pt-3">
-                        <span class="absolute top-0 left-0 w-8 h-[2px] bg-brand-red"></span>
+                    <h4 class="text-white font-bold text-[15px] tracking-wide mb-6 relative pb-3">
+                        <span class="absolute bottom-0 left-0 w-8 h-[2px] bg-brand-red"></span>
                         CONTACT US
                     </h4>
                     <ul class="space-y-5">
@@ -160,24 +150,17 @@
                             </div>
                         </li>
                     </ul>
-                </div>
+                </div>  
 
             </div>
 
 
             <!-- Bottom Copyright Row -->
-            <div class="flex flex-col md:flex-row items-center justify-between gap-4 pt-2 pb-4 relative z-10">
-                <p class="text-[13px] text-gray-400 font-medium">
+            <div class="pt-2 pb-2 relative z-10">
+                <p class="text-[13px] text-center text-gray-400 font-medium">
                     © 2026 <span class="text-brand-red font-semibold">Genius Bharat Power Engineer.</span> All rights
                     reserved.
-                </p>
-                <div class="flex items-center gap-4 text-[13px] text-gray-400 font-medium">
-                    <a href="#" class="hover:text-brand-red transition-colors">Privacy Policy</a>
-                    <span class="text-brand-red/50">|</span>
-                    <a href="#" class="hover:text-brand-red transition-colors">Terms & Conditions</a>
-                    <span class="text-brand-red/50">|</span>
-                    <a href="#" class="hover:text-brand-red transition-colors">Sitemap</a>
-                </div>
+                </p> 
             </div>
 
         </div>

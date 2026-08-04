@@ -123,8 +123,8 @@
             </div>
         </div>
         <!-- Right Content Area -->
-        <div class="w-full lg:w-[45%] h-full z-0 pointer-events-none overflow-hidden relative">
-            <img src="assets/img/solar-about.png" alt="Solar Power Plant Solutions" class="w-full h-full object-cover object-center">
+        <div class="w-full lg:w-[45%] h-full z-0 pointer-events-none overflow-hidden relative rounded-2xl">
+            <img src="assets/img/street-light.png" alt="Solar Power Plant Solutions" class="w-full h-full object-cover object-center">
         </div>
     </div>
 </section>

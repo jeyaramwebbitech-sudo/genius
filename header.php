@@ -41,93 +41,176 @@
     <header class="w-full bg-white shadow-md py-0 px-4 md:px-6 lg:px-10 xl:px-16 flex items-center justify-between z-50 sticky top-0 transition-all duration-300">
 
         <!-- Logo -->
-        <div class="flex items-center gap-3 py-4">
+        <a href="index.php" class="flex items-center gap-3 py-4">
             <img src="assets/img/logo.png" alt="Logo" class="w-36 xl:w-44 object-contain">
-        </div>
+        </a>
 
         <!-- Desktop Nav Links -->
-        <nav class="hidden lg:flex items-center gap-4 xl:gap-12 font-medium text-[13px] xl:text-sm h-full">
+        <nav class="hidden lg:flex items-center gap-4 xl:gap-12 font-medium text-[13px] xl:text-sm h-full relative">
 
-            <a href="index.php" class="relative text-brand-red font-medium py-6 whitespace-nowrap after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-brand-red">Home</a>
-            <a href="about.php" class="text-gray-900 font-medium hover:text-brand-red transition-colors py-6 whitespace-nowrap">About Us</a>
+            <a href="index.php" class="text-gray-900 font-medium hover:text-brand-red transition-colors py-6 whitespace-nowrap relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-brand-red after:transition-all after:duration-300">Home</a>
 
+            <a href="about.php" class="text-gray-900 font-medium hover:text-brand-red transition-colors py-6 whitespace-nowrap relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-brand-red after:transition-all after:duration-300">About Us</a>
 
-            <!-- Dropdown 2: Solutions (With Submenus) -->
-            <div class="relative group/nav h-full flex items-center">
-                <a href="#" class="text-gray-900 font-medium hover:text-brand-red transition-colors flex items-center gap-1 py-6 whitespace-nowrap">
+            <!-- ================= SOLUTIONS MEGA MENU (Image Grid Style) ================= -->
+            <div class="static lg:relative group/nav h-full flex items-center">
+
+                <a href="#" class="text-gray-900 font-medium group-hover/nav:text-brand-red transition-colors flex items-center gap-1 py-6 whitespace-nowrap relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 group-hover/nav:after:w-full after:h-[2px] after:bg-brand-red after:transition-all after:duration-300">
                     Solutions <i class="ph ph-caret-down text-xs transition-transform duration-300 group-hover/nav:rotate-180"></i>
                 </a>
 
-                <ul class="absolute top-[100%] left-0 w-64 bg-white shadow-xl border border-gray-100 rounded-b-lg opacity-0 invisible group-hover/nav:opacity-100 group-hover/nav:visible transition-all duration-300 transform translate-y-2 group-hover/nav:translate-y-0 z-50 py-2">
+                <!-- Mega Menu Container -->
+                <!-- Absolutely positioned to center on large screens, spanning wide to accommodate the 4 columns -->
+                <div class="absolute top-[100%] left-1/2 -translate-x-1/2 w-[95vw] max-w-[1100px] bg-white shadow-[0_30px_60px_-15px_rgba(0,0,0,0.15)] border-t border-gray-100 opacity-0 invisible group-hover/nav:opacity-100 group-hover/nav:visible transition-all duration-300 transform translate-y-2 group-hover/nav:translate-y-0 z-50 p-8 cursor-default">
 
-                    <!-- Level 2: Solar Energy Solutions -->
-                    <li class="relative group/sub">
-                        <a href="#" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 flex items-center justify-between transition-colors">
-                            Solar Energy Solutions <i class="ph ph-caret-right text-xs transition-transform duration-300 group-hover/sub:translate-x-1"></i>
-                        </a>
-                        <ul class="absolute top-0 left-full w-56 bg-white shadow-xl border border-gray-100 rounded-lg opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-300 transform translate-x-2 group-hover/sub:translate-x-0 z-50 py-2 -ml-1">
-                            <li><a href="solar-power-plants.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Solar Power Plants</a></li>
-                            <li><a href="solar-street-lights.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Solar Street Lights</a></li> 
-                        </ul>
-                    </li>
+                    <!-- 4-Column Grid Layout -->
+                    <div class="grid grid-cols-4 gap-8">
 
-                    <!-- Level 2: Battery Solutions -->
-                    <li class="relative group/sub">
-                        <a href="#" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 flex items-center justify-between transition-colors">
-                            Water Heaters <i class="ph ph-caret-right text-xs transition-transform duration-300 group-hover/sub:translate-x-1"></i>
-                        </a>
-                        <ul class="absolute top-0 left-full w-56 bg-white shadow-xl border border-gray-100 rounded-lg opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-300 transform translate-x-2 group-hover/sub:translate-x-0 z-50 py-2 -ml-1">
-                            <li><a href="flat-plate-collector.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Flat Plate Collector</a></li>
-                            <li><a href="evacuated-tube-collector.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Evacuated Tube Collector</a></li> 
-                        </ul>
-                    </li>
+                        <!-- Column 1: Solar Energy -->
+                        <div class="flex flex-col p-4 rounded-xl border transition-all duration-200 group/btn bg-[#fff6f6] border-red-100">
+                            <!-- Replace with actual category image -->
+                            <img src="assets/img/menu/solar.png" alt="Solar Energy Solutions" class="w-full rounded-lg object-cover mb-4">
 
-                    <!-- Level 2: Water Treatment -->
-                    <li class="relative group/sub">
-                        <a href="#" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 flex items-center justify-between transition-colors">
-                            Battery Solutions <i class="ph ph-caret-right text-xs transition-transform duration-300 group-hover/sub:translate-x-1"></i>
-                        </a>
-                        <ul class="absolute top-0 left-full w-60 bg-white shadow-xl border border-gray-100 rounded-lg opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-300 transform translate-x-2 group-hover/sub:translate-x-0 z-50 py-2 -ml-1">
-                            <li><a href="industrial-tubular-batteries.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Industrial Tubular Batteries</a></li>
-                            <li><a href="automotive-batteries.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Automotive Batteries</a></li>
-                            <li><a href="solar-batteries.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Solar Batteries</a></li> 
-                        </ul>
-                    </li>
+                            <!-- Section Heading -->
+                            <div class="font-bold text-gray-900 text-[14px] flex items-center group/heading mb-3 transition-colors">
+                                Solar Energy Solutions
+                            </div>
 
-                    <li class="relative group/sub">
-                        <a href="#" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 flex items-center justify-between transition-colors">
-                            Water Treatments <i class="ph ph-caret-right text-xs transition-transform duration-300 group-hover/sub:translate-x-1"></i>
-                        </a>
-                        <ul class="absolute top-0 left-full w-56 bg-white shadow-xl border border-gray-100 rounded-lg opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-300 transform translate-x-2 group-hover/sub:translate-x-0 z-50 py-2 -ml-1">
-                            <li><a href="ro-plant.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Ro Plant</a></li>
-                            <li><a href="water-softening-plants.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Water Softening Plants</a></li> 
-                            <li><a href="demineralization-dm-water-treatment-plants.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Demineralization ( DM ) Water Treatment Plants</a></li>  
-                        </ul>
-                    </li>
-                </ul>
+                            <!-- Links List -->
+                            <ul class="flex flex-col gap-2.5">
+                                <li>
+                                    <a href="solar-power-plants.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Solar Power Plants
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="solar-street-lights.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Solar Street Lights
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 2: Water Heaters -->
+                        <div class="flex flex-col p-4 rounded-xl border transition-all duration-200 group/btn bg-[#fff6f6] border-red-100">
+                            <!-- Replace with actual category image -->
+                            <img src="assets/img/menu/water.png" alt="Water Heaters" class="w-full rounded-lg object-cover mb-4">
+
+                            <!-- Section Heading -->
+                            <div class="font-bold text-gray-900 text-[14px] flex items-center group/heading mb-3 transition-colors">
+                                Water Heaters
+                            </div>
+
+                            <!-- Links List -->
+                            <ul class="flex flex-col gap-2.5">
+                                <li>
+                                    <a href="flat-plate-collector.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Flat Plate Collector
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="evacuated-tube-collector.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Evacuated Tube Collector
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 3: Battery Solutions -->
+                        <div class="flex flex-col p-4 rounded-xl border transition-all duration-200 group/btn bg-[#fff6f6] border-red-100">
+                            <!-- Replace with actual category image -->
+                            <img src="assets/img/menu/battery.png" alt="Battery Solutions" class="w-full rounded-lg object-cover mb-4">
+
+                            <!-- Section Heading -->
+                            <div class="font-bold text-gray-900 text-[14px] flex items-center group/heading mb-3 transition-colors">
+                                Battery Solutions
+                            </div>
+
+                            <!-- Links List -->
+                            <ul class="flex flex-col gap-2.5">
+                                <li>
+                                    <a href="industrial-tubular-batteries.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Industrial Tubular Batteries
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="automotive-batteries.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Automotive Batteries
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="solar-batteries.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Solar Batteries
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Column 4: Water Treatments -->
+                        <div class="flex flex-col p-4 rounded-xl border transition-all duration-200 group/btn bg-[#fff6f6] border-red-100">
+                            <!-- Replace with actual category image -->
+                            <img src="assets/img/menu/water-treatment.png" alt="Water Treatments" class="w-full rounded-lg object-cover mb-4">
+
+                            <!-- Section Heading -->
+                            <div class="font-bold text-gray-900 text-[14px] flex items-center group/heading mb-3 transition-colors">
+                                Water Treatments
+                            </div>
+
+                            <!-- Links List -->
+                            <ul class="flex flex-col gap-2.5">
+                                <li>
+                                    <a href="ro-plant.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        RO Plant
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="water-softening-plants.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Water Softening Plants
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="demineralization.php" class="group flex items-center text-gray-600 text-[13px] hover:text-brand-red transition-colors duration-300">
+                                        Demineralization Plant
+                                        <i class="ph-bold ph-caret-right text-brand-red ml-1.5 transform transition-transform duration-300 group-hover:translate-x-1.5"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </div>
             </div>
 
-            <!-- Dropdown 4: Downloads -->
-            <div class="relative group/nav h-full flex items-center">
-                <a href="#" class="text-gray-900 font-medium hover:text-brand-red transition-colors flex items-center gap-1 py-6 whitespace-nowrap">
+            <!-- <div class="relative group/nav h-full flex items-center">
+                <a href="#" class="text-gray-900 font-medium group-hover/nav:text-brand-red transition-colors flex items-center gap-1 py-6 whitespace-nowrap relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 group-hover/nav:after:w-full after:h-[2px] after:bg-brand-red after:transition-all after:duration-300">
                     Downloads <i class="ph ph-caret-down text-xs transition-transform duration-300 group-hover/nav:rotate-180"></i>
                 </a>
-                <ul class="absolute top-[100%] right-0 w-56 bg-white shadow-xl border border-gray-100 rounded-b-lg opacity-0 invisible group-hover/nav:opacity-100 group-hover/nav:visible transition-all duration-300 transform translate-y-2 group-hover/nav:translate-y-0 z-50 py-2">
-                    <li><a href="product-brochures.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Product Brochures</a></li>
-                    <li><a href="company-profile.pdf" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Company Profile PDF</a></li>
-                    <li><a href="technical-datasheets.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Technical Datasheets</a></li>
-                    <li><a href="certifications.php" class="px-5 py-2.5 text-gray-900 font-medium hover:text-brand-red hover:bg-red-50 block transition-colors">Certifications</a></li>
-                </ul>
-            </div>
 
-            <a href="contact.php" class="text-gray-900 font-medium hover:text-brand-red transition-colors py-6 whitespace-nowrap">Contact</a>
+                <ul class="absolute top-[100%] right-0 w-60 bg-white shadow-[0_15px_30px_-5px_rgba(0,0,0,0.1)] border border-gray-100 rounded-b-lg opacity-0 invisible group-hover/nav:opacity-100 group-hover/nav:visible transition-all duration-300 transform translate-y-2 group-hover/nav:translate-y-0 z-50 py-2">
+                    <li><a href="product-brochures.php" class="px-5 py-2.5 text-gray-700 text-[13px] hover:text-brand-red hover:bg-red-50 block transition-colors">Product Brochures</a></li>
+                    <li><a href="company-profile.pdf" class="px-5 py-2.5 text-gray-700 text-[13px] hover:text-brand-red hover:bg-red-50 block transition-colors">Company Profile PDF</a></li>
+                    <li><a href="technical-datasheets.php" class="px-5 py-2.5 text-gray-700 text-[13px] hover:text-brand-red hover:bg-red-50 block transition-colors">Technical Datasheets</a></li>
+                    <li><a href="certifications.php" class="px-5 py-2.5 text-gray-700 text-[13px] hover:text-brand-red hover:bg-red-50 block transition-colors">Certifications</a></li>
+                </ul>
+            </div> -->
+
+            <a href="contact.php" class="text-gray-900 font-medium hover:text-brand-red transition-colors py-6 whitespace-nowrap relative after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-brand-red after:transition-all after:duration-300">Contact</a>
         </nav>
 
         <!-- Right Side: CTA & Mobile Hamburger Button -->
         <div class="flex items-center gap-4 py-4">
             <!-- CTA -->
-            <a href="contact.php" class="hidden xl:flex items-center justify-center gap-2 bg-brand-red hover:bg-brand-redHover transition-colors text-white text-[13px] font-medium py-2.5 px-5 rounded-md shadow-md shadow-brand-red/20 whitespace-nowrap">
-                GET A QUOTE <i class="ph ph-arrow-right"></i>
+            <a href="contact.php" class="hidden md:flex items-center justify-center gap-2 bg-brand-red hover:bg-red-700 transition-colors text-white text-[13px] font-medium py-2.5 px-6 rounded shadow-md shadow-brand-red/20 whitespace-nowrap group">
+                GET A QUOTE <i class="ph ph-arrow-right transition-transform group-hover:translate-x-1"></i>
             </a>
 
             <!-- Mobile Menu Open Button -->
@@ -144,32 +227,19 @@
     <div id="mobile-offcanvas" class="fixed top-0 right-0 h-full w-[300px] sm:w-[360px] bg-white shadow-2xl z-[70] transform translate-x-full transition-transform duration-300 flex flex-col lg:hidden overflow-hidden">
 
         <!-- Off-Canvas Header (Logo & Close Button) -->
-        <div class="flex items-center justify-between p-6 border-b border-gray-100">
+        <a href="index.php" class="flex items-center justify-between p-6 border-b border-gray-100">
             <img src="assets/img/logo.png" alt="Logo" class="w-32 object-contain">
             <button id="close-menu-btn" class="text-gray-500 hover:text-brand-red text-2xl focus:outline-none p-2 bg-gray-50 hover:bg-red-50 rounded-full transition-colors">
                 <i class="ph ph-x"></i>
             </button>
-        </div>
+        </a>
 
         <!-- Off-Canvas Scrollable Content (Accordion) -->
         <div class="flex-col py-2 px-6 pb-8 overflow-y-auto flex-grow">
 
-            <a href="index.php" class="text-brand-red font-medium block py-4 border-b border-gray-100">Home</a>
+            <a href="index.php" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">Home</a>
+            <a href="about.php" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">About Us</a>
 
-            <!-- Mobile Dropdown: About Us -->
-            <div class="border-b border-gray-100">
-                <button class="mob-toggle-btn w-full flex items-center justify-between py-4 text-gray-700 font-medium hover:text-brand-red transition-colors">
-                    About Us <i class="ph ph-caret-down text-sm transition-transform duration-300"></i>
-                </button>
-                <div class="mob-submenu hidden flex-col pl-4 pb-3">
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block mt-1">Company Profile</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Vision & Mission</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Our Journey</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Why Bharat Power</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Certifications</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Team</a>
-                </div>
-            </div>
 
             <!-- Mobile Dropdown: Solutions (With nested accordions) -->
             <div class="border-b border-gray-100">
@@ -185,12 +255,18 @@
                             Solar Energy Solutions <i class="ph ph-caret-down text-xs transition-transform duration-300"></i>
                         </button>
                         <div class="mob-submenu hidden flex-col pl-4 border-l border-gray-100 ml-1 mt-1 mb-2 gap-1.5">
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">On Grid</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Off Grid</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Hybrid Systems</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Solar Water Heater</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Solar Water Pump</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Commercial Solar</a>
+                            <a href="solar-power-plants.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Solar Power Plants</a>
+                            <a href="solar-street-lights.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Solar Street Lights</a>
+                        </div>
+                    </div>
+
+                    <div class="border-l-2 border-gray-100 pl-3 my-1">
+                        <button class="mob-toggle-btn w-full flex items-center justify-between py-2.5 text-gray-600 font-medium hover:text-brand-red transition-colors text-sm">
+                            Water Heaters <i class="ph ph-caret-down text-xs transition-transform duration-300"></i>
+                        </button>
+                        <div class="mob-submenu hidden flex-col pl-4 border-l border-gray-100 ml-1 mt-1 mb-2 gap-1.5">
+                            <a href="flat-plate-collector.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Flat Plate Collector</a>
+                            <a href="evacuated-tube-collector.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Evacuated Tube Collector</a>
                         </div>
                     </div>
 
@@ -200,11 +276,9 @@
                             Battery Solutions <i class="ph ph-caret-down text-xs transition-transform duration-300"></i>
                         </button>
                         <div class="mob-submenu hidden flex-col pl-4 border-l border-gray-100 ml-1 mt-1 mb-2 gap-1.5">
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Tubular Batteries</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Solar Batteries</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Automotive Batteries</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Inverter Batteries</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Industrial Batteries</a>
+                            <a href="industrial-tubular-batteries.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Industrial Tubular Batteries</a>
+                            <a href="automotive-batteries.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Automotive Batteries</a>
+                            <a href="solar-batteries.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Solar Batteries</a>
                         </div>
                     </div>
 
@@ -214,56 +288,36 @@
                             Water Treatment <i class="ph ph-caret-down text-xs transition-transform duration-300"></i>
                         </button>
                         <div class="mob-submenu hidden flex-col pl-4 border-l border-gray-100 ml-1 mt-1 mb-2 gap-1.5">
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">RO Plant</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Water Softener</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">DM Plant</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Industrial Water Plant</a>
-                            <a href="#" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Customized Solutions</a>
+                            <a href="ro-plant.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">RO Plant</a>
+                            <a href="water-softener.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Water Softener</a>
+                            <a href="demineralization.php" class="text-sm text-gray-500 hover:text-brand-red py-1.5">Demineralization Plant</a>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!-- Mobile Dropdown: Industries -->
-            <div class="border-b border-gray-100">
-                <button class="mob-toggle-btn w-full flex items-center justify-between py-4 text-gray-700 font-medium hover:text-brand-red transition-colors">
-                    Industries <i class="ph ph-caret-down text-sm transition-transform duration-300"></i>
-                </button>
-                <div class="mob-submenu hidden flex-col pl-4 pb-3">
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block mt-1">Residential</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Commercial</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Industrial</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Agriculture</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Educational Institutions</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Hospitals</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Hotels</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Government Projects</a>
-                </div>
-            </div>
-
-            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">Projects</a>
-            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">Products</a>
-            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">Gallery</a>
-            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">Blog / Insights</a>
-
-            <!-- Mobile Dropdown: Downloads -->
-            <div class="border-b border-gray-100">
-                <button class="mob-toggle-btn w-full flex items-center justify-between py-4 text-gray-700 font-medium hover:text-brand-red transition-colors">
-                    Downloads <i class="ph ph-caret-down text-sm transition-transform duration-300"></i>
-                </button>
-                <div class="mob-submenu hidden flex-col pl-4 pb-3">
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block mt-1">Product Brochures</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Company Profile PDF</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Technical Datasheets</a>
-                    <a href="#" class="py-2.5 pl-3 border-l-2 border-gray-100 text-sm text-gray-600 hover:text-brand-red block">Certifications</a>
-                </div>
-            </div>
-
-            <a href="#" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">Contact</a>
+            <a href="contact.php" class="text-gray-700 hover:text-brand-red font-medium block py-4 border-b border-gray-100">Contact</a>
 
             <!-- Mobile CTA -->
-            <a href="#" class="w-full flex items-center justify-center gap-2 bg-brand-red hover:bg-[#c2141a] text-white text-sm font-medium py-4 px-6 rounded-md mt-8 shadow-md">
+            <a href="contact.php" class="w-full flex items-center justify-center gap-2 bg-brand-red hover:bg-[#c2141a] text-white text-sm font-medium py-4 px-6 rounded-md mt-8 shadow-md">
                 GET A QUOTE <i class="ph ph-arrow-right"></i>
             </a>
+
+            <div class="w-full lg:w-auto border-t border-white/10 pt-8 lg:pt-0 lg:border-none flex flex-col">
+                <div class="flex items-center gap-3">
+                    <a href="https://www.facebook.com/" class="w-9 h-9 rounded-full border border-gray-700 flex items-center justify-center text-black hover:bg-brand-red hover:text-black hover:border-brand-red transition-all shadow-sm">
+                        <i class="ph-fill ph-facebook-logo text-[18px]"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/" class="w-9 h-9 rounded-full border border-gray-700 flex items-center justify-center text-black hover:bg-brand-red hover:text-black hover:border-brand-red transition-all shadow-sm">
+                        <i class="ph-fill ph-linkedin-logo text-[18px]"></i>
+                    </a>
+                    <a href="https://twitter.com/" class="w-9 h-9 rounded-full border border-gray-700 flex items-center justify-center text-black hover:bg-brand-red hover:text-black hover:border-brand-red transition-all shadow-sm">
+                        <i class="ph-fill ph-twitter-logo text-[18px]"></i>
+                    </a>
+                    <a href="https://www.youtube.com/" class="w-9 h-9 rounded-full border border-gray-700 flex items-center justify-center text-black hover:bg-brand-red hover:text-black hover:border-brand-red transition-all shadow-sm">
+                        <i class="ph-fill ph-youtube-logo text-[18px]"></i>
+                    </a>
+                </div>
+            </div>
         </div>
     </div>

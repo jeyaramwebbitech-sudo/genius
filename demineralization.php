@@ -23,7 +23,7 @@
 
             <!-- Page Title -->
             <h1 class="font-display font-bold text-4xl sm:text-5xl text-white mb-4 tracking-tight">
-                Demineralization (DM) Water Treatment Plants
+                Demineralization (DM) Plants
             </h1>
 
             <!-- Red Accent Divider -->
@@ -201,7 +201,7 @@
 
 </section>
 
-
+    
 <!-- FEATURES HIGHLIGHT STRIP -->
 <section class="py-8 pt-0 bg-[#FAFAFA] font-sans">
     <div class="max-w-[1400px] mx-auto px-4 lg:px-6">

@@ -267,7 +267,7 @@
                     <div class="h-[1px] w-12 bg-red-200"></div>
                 </div>
 
-                <div class="flex-1 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-y-6 gap-x-4">
+                <div class="flex-1 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-y-6 gap-x-4">
 
                     <!-- Row 1 -->
                     <div class="flex items-start gap-2">
@@ -405,7 +405,7 @@
                     <div class="h-[1px] w-12 bg-red-200"></div>
                 </div>
 
-                <div class="flex-1 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-y-6 gap-x-4">
+                <div class="flex-1 grid grid-cols-1 md:grid-cols-3 lg:grid-cols-5 gap-y-6 gap-x-4">
 
                     <!-- Row 1 -->
                     <div class="flex items-start gap-2">
