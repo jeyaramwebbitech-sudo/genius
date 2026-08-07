@@ -40,7 +40,8 @@
                 <i class="ph ph-caret-right text-brand-red text-sm mt-0.5"></i>
 
                 <!-- Current Page -->
-                <span class="text-brand-red">Solar Power Plants</span>
+                <span style="color: #ff0000;
+">Solar Power Plants</span>
             </div>
 
         </div>
@@ -274,7 +275,7 @@
                         <i class="ph-fill ph-check-circle text-brand-red text-[16px] mt-0.5 flex-shrink-0"></i>
                         <div class="flex flex-col">
                             <span class="font-bold text-[14px] text-gray-900 leading-tight mb-0.5">Type of Solar Cells</span>
-                            <span class="text-[14px] text-gray-500 font-medium">Mono / Poly Crystal Line</span>
+                            <span class="text-[14px] text-gray-500 font-medium">Mono / Poly Crystal line</span>
                         </div>
                     </div>
 
@@ -308,16 +309,7 @@
                             <span class="font-bold text-[14px] text-gray-900 leading-tight mb-0.5">Charging Hours</span>
                             <span class="text-[14px] text-gray-500 font-medium">5 - 6 Hours</span>
                         </div>
-                    </div>
-
-                    <!-- Row 2 -->
-                    <div class="flex items-start gap-2">
-                        <i class="ph-fill ph-check-circle text-brand-red text-[16px] mt-0.5 flex-shrink-0"></i>
-                        <div class="flex flex-col">
-                            <span class="font-bold text-[14px] text-gray-900 leading-tight mb-0.5">Charging Hours</span>
-                            <span class="text-[14px] text-gray-500 font-medium">5 - 6 Hours</span>
-                        </div>
-                    </div>
+                    </div> 
 
                     <div class="flex items-start gap-2">
                         <i class="ph-fill ph-check-circle text-brand-red text-[16px] mt-0.5 flex-shrink-0"></i>
@@ -412,7 +404,7 @@
                         <i class="ph-fill ph-check-circle text-brand-red text-[16px] mt-0.5 flex-shrink-0"></i>
                         <div class="flex flex-col">
                             <span class="font-bold text-[14px] text-gray-900 leading-tight mb-0.5">Type of Solar Cells</span>
-                            <span class="text-[14px] text-gray-500 font-medium">Mono / Poly Crystal Line</span>
+                            <span class="text-[14px] text-gray-500 font-medium">Mono / Poly Crystal line</span>
                         </div>
                     </div>
 
@@ -446,16 +438,7 @@
                             <span class="font-bold text-[14px] text-gray-900 leading-tight mb-0.5">Charging Hours</span>
                             <span class="text-[14px] text-gray-500 font-medium">5 - 6 Hours</span>
                         </div>
-                    </div>
-
-                    <!-- Row 2 -->
-                    <div class="flex items-start gap-2">
-                        <i class="ph-fill ph-check-circle text-brand-red text-[16px] mt-0.5 flex-shrink-0"></i>
-                        <div class="flex flex-col">
-                            <span class="font-bold text-[14px] text-gray-900 leading-tight mb-0.5">Charging Hours</span>
-                            <span class="text-[14px] text-gray-500 font-medium">5 - 6 Hours</span>
-                        </div>
-                    </div>
+                    </div> 
 
                     <div class="flex items-start gap-2">
                         <i class="ph-fill ph-check-circle text-brand-red text-[16px] mt-0.5 flex-shrink-0"></i>

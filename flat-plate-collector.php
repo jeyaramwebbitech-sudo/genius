@@ -40,7 +40,8 @@
                 <i class="ph ph-caret-right text-brand-red text-sm mt-0.5"></i>
 
                 <!-- Current Page -->
-                <span class="text-brand-red">Flat Plate Collector</span>
+                <span style="color: #ff0000;
+">Flat Plate Collector</span>
             </div>
 
         </div>

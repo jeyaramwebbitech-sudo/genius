@@ -40,7 +40,8 @@
                 <i class="ph ph-caret-right text-brand-red text-sm mt-0.5"></i>
 
                 <!-- Current Page -->
-                <span class="text-brand-red">Evacuated Tube Collector</span>
+                <span style="color: #ff0000;
+">Evacuated Tube Collector</span>
             </div>
 
         </div>
@@ -123,7 +124,7 @@
         <!-- ================= LEFT COLUMN: RED FEATURE CARD ================= -->
         <div class="relative rounded-[24px] overflow-hidden p-8 sm:p-10 min-h-[420px] flex bg-cover bg-center bg-no-repeat" style="background-image: url('assets/img/evacuated.png');">
 
-         
+
             <!-- Features List -->
             <div class="relative z-10 flex flex-col justify-center gap-8 w-full sm:w-[65%] lg:w-[55%]">
 

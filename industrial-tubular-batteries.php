@@ -40,7 +40,8 @@
                 <i class="ph ph-caret-right text-brand-red text-sm mt-0.5"></i>
 
                 <!-- Current Page -->
-                <span class="text-brand-red">Industrial Tubular Batteries</span>
+                <span style="color: #ff0000;
+">Industrial Tubular Batteries</span>
             </div>
 
         </div>

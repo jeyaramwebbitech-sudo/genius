@@ -40,7 +40,8 @@
                 <i class="ph ph-caret-right text-brand-red text-sm mt-0.5"></i>
 
                 <!-- Current Page -->
-                <span class="text-brand-red">Contact Us</span>
+                <span style="color: #ff0000;
+">Contact Us</span>
             </div>
 
         </div>
@@ -65,7 +66,7 @@
 
             <!-- Main Title -->
             <h2 class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.25rem] text-gray-900 leading-[1.1] mb-5 tracking-tight">
-                Let's Connect <br>
+                Connect  
                 <span class="text-brand-red">With Us</span>
             </h2>
 

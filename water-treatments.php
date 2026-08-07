@@ -40,7 +40,8 @@
                 <i class="ph ph-caret-right text-brand-red text-sm mt-0.5"></i>
 
                 <!-- Current Page -->
-                <span class="text-brand-red">Water Treatments</span>
+                <span style="color: #ff0000;
+">Water Treatments</span>
             </div>
 
         </div>

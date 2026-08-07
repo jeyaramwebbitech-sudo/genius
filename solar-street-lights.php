@@ -40,7 +40,8 @@
                 <i class="ph ph-caret-right text-brand-red text-sm mt-0.5"></i>
 
                 <!-- Current Page -->
-                <span class="text-brand-red">Solar Street Lights</span>
+                <span style="color: #ff0000;
+">Solar Street Lights</span>
             </div>
 
         </div>
